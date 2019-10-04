@@ -1,7 +1,7 @@
 View our non-code materials for CalvinHealiva through our wiki!
 
 ***
-See more information in our README
+See more information in our README.
 
 ***
 
