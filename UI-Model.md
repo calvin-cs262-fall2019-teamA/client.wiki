@@ -1,3 +1,3 @@
 View our current UI Model for CalvinHealiva:
-<img width="3497" alt="image" src="https://user-images.githubusercontent.com/38587739/66541830-9c840000-eafe-11e9-920b-d6fdd747b3b3.png">
+![image](https://user-images.githubusercontent.com/38587739/66593886-e5bb6a80-eb65-11e9-9052-5bcbaa9ae230.png)
 
