@@ -1,1 +1,1 @@
-![](https://user-images.githubusercontent.com/39103390/66624127-dadff480-ebbc-11e9-8ce5-d98d2ae14e1a.png)
+https://github.com/calvin-cs262-fall2019-teamA/client/pull/15#issuecomment-544290298
