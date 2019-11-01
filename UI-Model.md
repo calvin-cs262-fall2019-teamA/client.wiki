@@ -1,7 +1,7 @@
 View our UI Models for CalvinHealiva:
 
 10.29.19 Model
-![image](https://user-images.githubusercontent.com/38587739/68038755-05473e00-fca1-11e9-9dfa-26f5d1489a33.png)
+![image](https://user-images.githubusercontent.com/38587739/68039086-bea61380-fca1-11e9-98d5-ffd44e40efd9.png)
 
 10.10.19 Model
 ![image](https://user-images.githubusercontent.com/38587739/66593886-e5bb6a80-eb65-11e9-9052-5bcbaa9ae230.png)
