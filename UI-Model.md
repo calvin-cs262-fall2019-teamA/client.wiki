@@ -1,5 +1,8 @@
 View our UI Models for CalvinHealiva:
 
+11.7.19 Model
+![image](https://user-images.githubusercontent.com/38587739/68369861-3db7a380-0109-11ea-857c-df2010bc8e2a.png)
+
 10.29.19 Model
 ![image](https://user-images.githubusercontent.com/38587739/68039086-bea61380-fca1-11e9-98d5-ffd44e40efd9.png)
 
