@@ -4,5 +4,5 @@
 * Native Java should be used as the programming language. 
 * SQLite should be used for the database implementation. 
 * Relational database should be implemented.
-* The app should respond in 2-3 seconds after user's interaction with the app. 
+* The app should respond in 2-3 seconds to user commands under normal circumstances.
 * The app should have a consistent color scheme. 
