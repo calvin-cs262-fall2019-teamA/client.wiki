@@ -5,3 +5,4 @@ Welcome to the client wiki!
    * [UI Model](https://github.com/calvin-cs262-fall2019-teamA/client/wiki/UI-Model)
 * [Non-functional requirements](https://github.com/calvin-cs262-fall2019-teamA/client/wiki/Non-functional-requirements)
 * [Database Schema](https://github.com/calvin-cs262-fall2019-teamA/client/blob/master/postgresql/postgresql.sql)
+* [Deployment Diagram]
