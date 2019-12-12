@@ -8,3 +8,4 @@ Welcome to the client wiki!
 * [Deployment Diagram](https://user-images.githubusercontent.com/43381314/70672210-77218880-1c4c-11ea-8e1e-4eed28d37545.png)
 * [Test Report - CS108](https://github.com/calvin-cs262-fall2019-teamA/client/wiki/Test-Report-CS108-Students)
 * [Test Report - Stakeholders](https://github.com/calvin-cs262-fall2019-teamA/client/wiki/Test-Report-Stakeholders)
+* [FAQ](https://github.com/calvin-cs262-fall2019-teamA/client/wiki/FAQ)
