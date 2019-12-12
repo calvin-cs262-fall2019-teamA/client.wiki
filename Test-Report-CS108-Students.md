@@ -1,6 +1,8 @@
 **Calvin Healiva Test Report – CS 108 students **
 
-     On the first week of December 2019, we tested our Calvin Healiva app with the construction tag. The test users during this third test (the first test being with Professor Vander Linden and the second with our CS262 stakeholders) were the CS108 students who volunteered to test out the app. 
+     On the first week of December 2019, we tested our Calvin Healiva app with the construction tag. The test users during this third test the first test being with the 
+***
+Professor and the second with our CS262 stakeholders were the CS108 students who volunteered to test out the app. 
 
      The user tasks that we tested were the login and create account functionality, the messaging functionality, the anonymity functionality, and the appointments functionality. We also made sure to ask the test users what they thought about the app in terms of its looks and design. 
 
@@ -33,3 +35,7 @@ o	We weren’t able to reproduce this problem when we tried it at a later time. 
 o	We have created a task to make the keyboard go away on off click. The final version of our app should have this change implemented.
 
 We would like to thank all of our CS 108 test users who offered up their time to try out our app and give feedback. 
+
+***
+
+***
